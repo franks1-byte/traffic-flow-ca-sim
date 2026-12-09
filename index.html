@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Traffic Flow Nagel-Schreckenberg Sim</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="card top">
+        <div><span class="eyebrow">Research Strategy Game</span><h1>Traffic Flow Nagel-Schreckenberg Sim</h1><div class="muted">Cellular automaton highway congestion strategy game optimizing signal timing to eliminate phantom jams.</div></div>
+      </header>
+      <div class="grid">
+          <section class="card"><h2>Interactive Simulation Viewport</h2>
+            <div class="row" style="margin-bottom:10px;">
+              <label>Parameter A <input id="g-a" type="range" min="1" max="30" value="14" /></label>
+              <label>Parameter B <input id="g-b" type="range" min="1" max="30" value="12" /></label>
+              <button id="step-btn" type="button">Run 10 Steps</button>
+              <button id="rst-btn" type="button" class="ghost">Reset</button>
+            </div>
+            <canvas id="sim-canvas" width="560" height="290"></canvas>
+          </section>
+          <section class="card"><h2>Research Telemetry</h2>
+            <div class="kpis">
+              <div class="card"><span class="muted">Epoch</span><div id="k-ep" class="kpi">0</div></div>
+              <div class="card"><span class="muted">Throughput</span><div id="k-m1" class="kpi">50</div></div>
+              <div class="card"><span class="muted">Jam Index</span><div id="k-m2" class="kpi">20</div></div>
+            </div>
+            <p id="g-status" class="muted" style="margin-top:12px;">Adjust parameters and step the simulation to analyze system equilibrium.</p>
+          </section>
+        </div>
+    </div>
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>
